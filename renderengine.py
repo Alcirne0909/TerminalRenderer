@@ -9,14 +9,16 @@ import numpy as np
 class renderer:
 
     def __init__(self):
-        self.image = Image.open("images.png").convert("RGB")
+        self.image = Image.open("images/images.png").convert("RGB")
         
         self.height = 200
         self.widgt = 200
         self.resizeToTerminalSize()
 
         self.typeOfPixel = "▀"
-
+        
+        if os.name == "nt":
+            os.system("") 
         pass
 
     def renderImage(self):
